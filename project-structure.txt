@@ -1,0 +1,6 @@
+Modules:
+1. CSV Upload
+2. CRUD Operations
+3. Search Transactions
+4. Parallel Processing
+5. Data Validation
